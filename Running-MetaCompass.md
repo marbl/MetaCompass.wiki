@@ -64,4 +64,4 @@ snakemake:
   -u, --unlock          unlock snakemake locks
 ```
 
-# Typical MetaCompass Command Line
+## Typical MetaCompass Command Line
