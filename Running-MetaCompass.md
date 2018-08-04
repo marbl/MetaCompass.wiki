@@ -65,16 +65,16 @@ snakemake:
 ```
 There are three library types:
 
-Paired reads:
+* Paired reads:
 
-RF: first read (/1) of fragment pair is sequenced as anti-sense (reverse(R)), and second read (/2) is in the sense strand (forward(F)); typical of the dUTP/UDG sequencing method.
-FR: first read (/1) of fragment pair is sequenced as sense (forward), and second read (/2) is in the antisense strand (reverse)
+* * RF: first read (/1) of fragment pair is sequenced as anti-sense (reverse(R)), and second read (/2) is in the sense strand (forward(F)); typical of the dUTP/UDG sequencing method.
+* * FR: first read (/1) of fragment pair is sequenced as sense (forward), and second read (/2) is in the antisense strand (reverse)
 
-Unpaired (single) reads:
+* Unpaired (single) reads:
 
-F: the single read is in the sense (forward) orientation
-R: the single read is in the antisense (reverse) orientation
+* * F: the single read is in the sense (forward) orientation
+* * R: the single read is in the antisense (reverse) orientation
 
-Paired reads and Unpaired reads
+* Paired reads and Unpaired reads
 
 # A typical MetaCompass command
