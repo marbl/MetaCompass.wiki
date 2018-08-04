@@ -63,5 +63,18 @@ snakemake:
   -F, --Force           force snakemake to rerun
   -u, --unlock          unlock snakemake locks
 ```
+There are three library types:
+
+Paired reads:
+
+RF: first read (/1) of fragment pair is sequenced as anti-sense (reverse(R)), and second read (/2) is in the sense strand (forward(F)); typical of the dUTP/UDG sequencing method.
+FR: first read (/1) of fragment pair is sequenced as sense (forward), and second read (/2) is in the antisense strand (reverse)
+
+Unpaired (single) reads:
+
+F: the single read is in the sense (forward) orientation
+R: the single read is in the antisense (reverse) orientation
+
+Paired reads and Unpaired reads
 
 # A typical MetaCompass command
