@@ -1,4 +1,4 @@
-**Reference-based Assembly Using MetaCompass**
+# **Reference-based Assembly Using MetaCompass**
 
 **Intro to MetaCompass**
 
