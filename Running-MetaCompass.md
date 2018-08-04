@@ -65,3 +65,9 @@ snakemake:
 ```
 
 ## Typical MetaCompass Command Line
+
+A typical MetaCompass command for assembling metagenomics data would be like so, running the entire process on a single high-memory server:
+
+python3 go_metacompass.py -P SRS044742/SRS044742.denovo_duplicates_marked.trimmed.1.fastq,SRS044742/SRS044742.denovo_duplicates_marked.trimmed.2.fastq -U SRS044742/SRS044742.denovo_duplicates_marked.trimmed.singleton.fastq -o example2_output
+
+## Parameters and Options to Consider when Running MetaCompas
