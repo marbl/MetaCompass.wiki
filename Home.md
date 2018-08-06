@@ -20,3 +20,6 @@ The MetaCompass software package can be downloaded here on GitHub. https://githu
 
 ## **Contact**
 vcepeda@cs.umd.edu
+
+## **References**
+
