@@ -90,4 +90,4 @@ A key step in the assembly process is dealing with reads aligning to multiple ge
 * The parameter "all" uses all read mappings to assemble the genomes. This option generates redundancy in the final contigs.
 
 #### Minimum depth of coverage to assemble each genome [-m [MINCOV]]
-An advantage of MetaCompass reference-guided assembly over De novo assembly is the capacity of assembling low-abundance bacterial genomes. For best results on low-abundance bacterial genomes, we recommend using MINCOV between 1 and 3.
+An advantage of MetaCompass reference-guided assembly over De novo assembly is the capacity of assembling low-abundance bacterial genomes. After each read is assigned to a particular genome, the contigs are build using a minimum depth of coverage threshold. For best results on low-abundance bacterial genomes, we recommend using MINCOV between 1 and 3.
