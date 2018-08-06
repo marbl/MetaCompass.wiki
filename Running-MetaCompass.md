@@ -87,7 +87,7 @@ However, if the set of genomes in the sample is known or you are trying to assem
 A key step in the assembly process is dealing with reads aligning to multiple genomes.
 * By default, MetaCompass assign each multi-mapped read to the genome with the highest "breadth" of coverage. This parameter choice works best for low-abundance genomes.
 * There is also the option of using "depth" of coverage to assign multi-mapped reads.
-* The parameter "all" uses all read mappings to assemble the contigs. This option generates redundancy in the final contigs.
+* The parameter "all" uses all read mappings to assemble the genomes. This option generates redundancy in the final contigs.
 
 #### Minimum depth of coverage to assemble each genome [-m [MINCOV]]
-MetaCompass reference-guided metagenomic assembler buildcontig is effective on low-abundance bacterial genomes. For best results on low-abundance bacterial genome, we recommend using MINCOV between 1 and 3.
+An advantage of MetaCompass reference-guided assembly over De novo assembly is the capacity of assembling low-abundance bacterial genomes. For best results on low-abundance bacterial genomes, we recommend using MINCOV between 1 and 3.
