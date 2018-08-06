@@ -68,7 +68,7 @@ snakemake:
 
 A typical MetaCompass command for assembling a metagenomic sample "Sample" containing paired-end and singleton reads would be like so:
 
-python3 go_metacompass.py -P Sample.1.fastq,Sample.2.fastq -U Sample.singleton.fastq -o Sample_output
+```python3 go_metacompass.py -P Sample.1.fastq,Sample.2.fastq -U Sample.singleton.fastq -o Sample_output```
 
 where:
 * Sample.1.fastq and Sample.2.fastq contain forward and reverse paired-end reads, respectively
