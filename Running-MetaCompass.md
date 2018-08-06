@@ -66,7 +66,7 @@ snakemake:
 
 ## Typical MetaCompass Command Line
 
-A typical MetaCompass command for assembling a metagenomic sample "Sample" containing paired-end and singleton reads would be like so:
+A typical MetaCompass command for assembling a metagenomic sample "Sample" containing paired-end and singleton reads would be:
 
 ```python3 go_metacompass.py -P Sample.1.fastq,Sample.2.fastq -U Sample.singleton.fastq -o Sample_output```
 
@@ -84,5 +84,6 @@ However, if the set of genomes in the sample is known or you are trying to assem
 ### Minimum depth of coverage to assemble reference-guided contigs [-m [MINCOV]]
 MetaCompass reference-guided metagenomic assembler buildcontig is effective on low-abundance bacterial genomes. For best results on low coverage genomes, we recommend using MINCOV between 1 and 3.
 
-### Choice of Breadth or depth of Coverage [-p [PICKREF]]
-By default, MetaCompass uses Breadth of coverage to assign reads
+### Choice of breadth or depth of coverage [-p [PICKREF]]
+A key step in the assembly process is dealing with reads aligning to multiple genomes.
+By default, MetaCompass assign each multi-mapped read to the genome with the highest breadth of coverage. This parameter choice works best for low-abundance genomes.
