@@ -76,3 +76,17 @@ where:
 * Sample_output is output directory
 
 ## Parameters and Options to Consider when Running MetaCompas
+
+* Rerefence fasta file [-r [REF]]
+By default, MetaCompass uses a marker gene approach to select references that are present in the input metagenome.
+However, if the set of genomes in the sample is known or you are trying to assemble a particular known genome from the sample we recommend using this option.
+
+* Minimum depth of coverage to assemble reference-guided contigs [-m [MINCOV]]
+MetaCompass reference-guided metagenomic assembler buildcontig is effective on low-abundance bacterial genomes. For best results we recommend using MINCOV between 1 and 3.
+
+* Choice of Breadth or depth of Coverage [-p [PICKREF]]
+By default, MetaCompass uses Breadth of coverage to choose 
+
+* -g [MINCTGLEN]
+* -k 
+* -t [THREADS]
