@@ -82,13 +82,12 @@ By default, MetaCompass uses a marker gene approach to select references that ar
 However, if the set of genomes in the sample is known or you are trying to assemble a particular known genome from the sample we recommend using this option.
 
 ### Reference-guided assembly parameres
- [-p [PICKREF]]
 
-1. Choice coverage to assemble reference-guided contigs [-p [PICKREF]]
+#### Choice of coverage to assign reads to genomes [-p [PICKREF]]
 A key step in the assembly process is dealing with reads aligning to multiple genomes.
 * By default, MetaCompass assign each multi-mapped read to the genome with the highest "breadth" of coverage. This parameter choice works best for low-abundance genomes.
 * There is also the option of using "depth" of coverage to assign multi-mapped reads.
 * The parameter "all" uses all read mappings to assemble the contigs. This option generates redundancy in the final contigs.
 
-#### Minimum depth of coverage to assemble reference-guided contigs [-m [MINCOV]]
+#### Minimum depth of coverage to assemble each genome [-m [MINCOV]]
 MetaCompass reference-guided metagenomic assembler buildcontig is effective on low-abundance bacterial genomes. For best results on low-abundance bacterial genome, we recommend using MINCOV between 1 and 3.
