@@ -20,7 +20,3 @@ The MetaCompass software package can be downloaded here on GitHub. https://githu
 
 ## **Contact**
 vcepeda@cs.umd.edu
-
-## **References**
-[1] M. Pop, A. Phillippy, A. L. Delcher, and S. L. Salzberg, “Comparative genome assembly,” Brief. Bioinform., vol. 5, no. 3, pp. 237–248, Jan. 2004.
-
