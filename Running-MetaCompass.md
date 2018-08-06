@@ -77,7 +77,9 @@ where:
 
 ## Parameters and Options to Consider when Running MetaCompas
 
-### Rerefence fasta file [-r [REF]]
+### Reference selection parameters
+
+#### Rerefence genomes fasta file [-r [REF]]
 By default, MetaCompass uses a marker gene approach to select references that are present in the metagenome.
 However, if the set of genomes in the sample is known or you are trying to assemble a particular known genome from the sample we recommend using this option.
 
