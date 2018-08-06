@@ -1,4 +1,4 @@
 1.[Home](https://github.com/marbl/MetaCompass/wiki)
-+ [Running MetaCompass](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass)
+2.[Running MetaCompass](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass)
 + [<SecondPageName>](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass)
 
