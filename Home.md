@@ -23,3 +23,6 @@ vcepeda@cs.umd.edu
 
 ## **References**
 [^fn1]: M. Pop, A. Phillippy, A. L. Delcher, and S. L. Salzberg, “Comparative genome assembly,” Brief. Bioinform., vol. 5, no. 3, pp. 237–248, Jan. 2004.
+[#Beyer2013]: http://dx.doi.org/ 10.1093/annonc/mds579 "Maintaining success, reducing treatment burden,
+focusing on survivorship: highlights from the third European consensus conference on diagnosis and 
+treatment of germ-cell cancer."
