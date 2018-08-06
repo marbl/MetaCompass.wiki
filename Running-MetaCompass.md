@@ -83,6 +83,11 @@ where:
 By default, MetaCompass uses a marker gene approach to select references that are present in the metagenome.
 However, if the set of genomes in the sample is known or you are trying to assemble a particular known genome from the sample we recommend using this option.
 
+### Read mapping parameters
+
+#### Filter recruited genomes with mash (experimental)[-f FILTER, --filter FILTER]
+After the Reference selection process, Bowtie2 is used to map reads to the selected reference genomes. By default, MetaCompass aligned the reads to all genomes but if too many genomes are selected (e.g. >300 genomes) Bowtie2 can become a bottleneck in MetaCompass. To speed up the process, we added the option of filtering the selected reference genomes using [Mash](http://mash.readthedocs.org/).
+
 ### Reference-guided assembly parameres
 
 #### Choice of coverage to assign reads to genomes [-p [PICKREF]]
