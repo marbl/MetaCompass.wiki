@@ -86,4 +86,6 @@ MetaCompass reference-guided metagenomic assembler buildcontig is effective on l
 
 ### Choice of breadth or depth of coverage [-p [PICKREF]]
 A key step in the assembly process is dealing with reads aligning to multiple genomes.
-By default, MetaCompass assign each multi-mapped read to the genome with the highest breadth of coverage. This parameter choice works best for low-abundance genomes.
+* By default, MetaCompass assign each multi-mapped read to the genome with the highest "breadth" of coverage. This parameter choice works best for low-abundance genomes.
+* There is also the option of using "depth" of coverage to assign multi-mapped reads.
+* There is also the option of using "all" read mappings. This option generates redundancy in the final contigs.
