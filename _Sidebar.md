@@ -6,8 +6,8 @@
    + [Parameters and options to consider when running MetaCompass](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass#parameters-and-options-to-consider-when-running-metacompas)
 3. [An example of real assembly with MetaCompass](https://github.com/marbl/MetaCompass/wiki/An-example-of-real-assembly-with-MetaCompass)
 4. [MetaCompass STEPS](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps)
-   + [Reference selection](https://github.com/marbl/MetaCompass/wiki#reference-selection)
+   + [Reference selection](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#reference-selection)
    + [Read mapping](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#read-mapping)
-   + [Assembly](https://github.com/marbl/MetaCompass/wiki#assembly)
-   + [Error correction](https://github.com/marbl/MetaCompass/wiki#error-correction)
+   + [Assembly](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#assembly)
+   + [Error correction](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#error-correction)
 
