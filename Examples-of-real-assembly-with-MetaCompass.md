@@ -205,7 +205,22 @@ Snakemake--->[OK]
 Cleaning up files..
 MetaCompass finished succesfully!
 ```
+The output will be in the specified folder example1_output:
+```
+ls example1_output/*
 
+example1_output/metacompass.final.ctg.fa
+
+example1_output/metacompass_logs:
+thao2000.0.bowtie2map.log
+thao2000.0.megahit.log
+thao2000.0.pilon.map.log
+
+example1_output/metacompass_output:
+metacompass_assembly_stats.tsv
+metacompass.final.ctg.fa
+metacompass_summary.tsv
+```
 
 # Reference-guided assembly with reference selection.
 
