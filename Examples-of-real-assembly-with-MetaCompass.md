@@ -1,16 +1,16 @@
 # Reference-guided assembly with known reference genomes (no reference selection).
--- Input data is available in the tutorial folder:
+Input data is available in the tutorial folder:
 
     Reference genome file:  Candidatus_Carsonella_ruddii_HT_Thao2000.fasta
     Metagenomic reads:      thao2000.1.fq
                             thao2000.2.fq	
--- Run:
+Run:
    
      python3 go_metacompass.py -r tutorial/Candidatus_Carsonella_ruddii_HT_Thao2000.fasta -P tutorial/thao2000.1.fq,tutorial/thao2000.2.fq -o example1_output -m 1 -t 4
 
--- You will see the following messages while running MetaCompass:
+You will see the following messages while running MetaCompass:
 
-`/cbcb/software/Linux-x86_64/packages/ncbi-blast-2.4.0+/bin/blastn
+```/cbcb/software/Linux-x86_64/packages/ncbi-blast-2.4.0+/bin/blastn
 /cbcb/project2-scratch/treangen/kmer/kmer-mask
 /cbcb/sw/RedHat-7-x86_64/users/treangen/local/mash/1.1.1/bin/mash
 /cbcb/sw/RedHat-7-x86_64/common/local/Python3/common/3.6.0/bin/snakemake
@@ -203,9 +203,9 @@ kmer-mask--->[OK]
 mash--->[OK]
 Snakemake--->[OK]
 Cleaning up files..
-MetaCompass finished succesfully!`
-75.35user 3.65system 1:18.42elapsed 100%CPU (0avgtext+0avgdata 763928maxresident)k
-4248inputs+954944outputs (11major+483512minor)pagefaults 0swaps
+MetaCompass finished succesfully!
+```
+
 
 # Reference-guided assembly with reference selection.
 
