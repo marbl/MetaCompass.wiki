@@ -10,7 +10,7 @@
 
 -- You will see the following messages while running MetaCompass:
 
-/cbcb/software/Linux-x86_64/packages/ncbi-blast-2.4.0+/bin/blastn
+`/cbcb/software/Linux-x86_64/packages/ncbi-blast-2.4.0+/bin/blastn
 /cbcb/project2-scratch/treangen/kmer/kmer-mask
 /cbcb/sw/RedHat-7-x86_64/users/treangen/local/mash/1.1.1/bin/mash
 /cbcb/sw/RedHat-7-x86_64/common/local/Python3/common/3.6.0/bin/snakemake
@@ -203,7 +203,7 @@ kmer-mask--->[OK]
 mash--->[OK]
 Snakemake--->[OK]
 Cleaning up files..
-MetaCompass finished succesfully!
+MetaCompass finished succesfully!`
 75.35user 3.65system 1:18.42elapsed 100%CPU (0avgtext+0avgdata 763928maxresident)k
 4248inputs+954944outputs (11major+483512minor)pagefaults 0swaps
 
