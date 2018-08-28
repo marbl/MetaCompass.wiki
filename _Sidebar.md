@@ -4,10 +4,11 @@
    + [Running MetaCompass](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass#running-metacompass)
    + [Typical MetaCompass command line](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass#typical-metacompass-command-line)
    + [Parameters and options to consider when running MetaCompass](https://github.com/marbl/MetaCompass/wiki/Running-MetaCompass#parameters-and-options-to-consider-when-running-metacompas)
-3. [Examples of real assembly with MetaCompass](https://github.com/marbl/MetaCompass/wiki/Examples-of-real-assembly-with-MetaCompass)
-4. [MetaCompass STEPS](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps)
+3. [MetaCompass STEPS](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps)
    + [Reference selection](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#reference-selection)
    + [Read mapping](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#read-mapping)
    + [Assembly](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#assembly)
    + [Error correction](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#error-correction)
+4. [Examples of real assembly with MetaCompass](https://github.com/marbl/MetaCompass/wiki/Examples-of-real-assembly-with-MetaCompass)
+5. [Analyzing MetaCompass results](https://github.com/marbl/MetaCompass/wiki/Analyzing-MetaCompass-results)
 
