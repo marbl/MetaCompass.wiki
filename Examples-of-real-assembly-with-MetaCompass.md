@@ -502,11 +502,3 @@ metacompass_assembly_stats.tsv
 metacompass.final.ctg.fa
 metacompass_summary.tsv
 ```
-
-3. Assemble
-4. Analyze results
-5. Reference-guided Contigs
-6. De novo contigs unassembled reads
-7. combined contigs
-8. coverage
-9. assembly statistics
