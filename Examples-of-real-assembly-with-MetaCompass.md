@@ -207,16 +207,14 @@ MetaCompass finished succesfully!
 ```
 The output will be in the specified folder example1_output:
 ```
-ls tutorial_thao_2018_ref/*
+ls tutorial_example1/*
 
-tutorial_thao_2018_ref/metacompass.final.ctg.fa
-
-tutorial_thao_2018_ref/metacompass_logs:
+tutorial_example1/metacompass_logs:
 thao2000.0.bowtie2map.log
 thao2000.0.megahit.log
 thao2000.0.pilon.map.log
 
-tutorial_thao_2018_ref/metacompass_output:
+tutorial_example1/metacompass_output:
 metacompass_assembly_stats.tsv
 metacompass.final.ctg.fa
 metacompass_summary.tsv
