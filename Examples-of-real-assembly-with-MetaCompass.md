@@ -6,7 +6,7 @@ Input data is available in the tutorial folder:
                             thao2000.2.fq	
 Run:
    
-     python3 go_metacompass.py -r tutorial/Candidatus_Carsonella_ruddii_HT_Thao2000.fasta -P tutorial/thao2000.1.fq,tutorial/thao2000.2.fq -o tutorial_thao_2018_ref -m 1 -t 4
+     python3 go_metacompass.py -r tutorial/Candidatus_Carsonella_ruddii_HT_Thao2000.fasta -P tutorial/thao2000.1.fq,tutorial/thao2000.2.fq -o tutorial_example1 -m 1 -t 4
 
 You will see the following messages while running MetaCompass:
 
@@ -38,7 +38,7 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---merge fastq reads
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.merged.fq
+Reason: Missing output files: tutorial_example1/thao2000.merged.fq
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
@@ -52,11 +52,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Build index .
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.sam; Input files updated by another job: tutorial_thao_2018_ref/thao2000.merged.fq
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/thao2000.sam; Input files updated by another job: tutorial_example1/thao2000.merged.fq
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 8.
+Finished job 9.
 2 of 11 steps (18%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (1):
@@ -66,12 +66,12 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Build contigs .
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.fasta; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.sam
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/contigs.fasta; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/thao2000.sam
 
-Skipped removing non-empty directory tutorial_thao_2018_ref/thao2000.0.assembly.out
+Skipped removing non-empty directory tutorial_example1/thao2000.0.assembly.out
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 5.
+Finished job 6.
 3 of 11 steps (27%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (1):
@@ -81,11 +81,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Map reads for pilon polishing.
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.2.fq, tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam, tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.1.fq; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.fasta
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.2.fq, tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam, tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.1.fq; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/contigs.fasta
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 6.
+Finished job 7.
 4 of 11 steps (36%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (2):
@@ -96,11 +96,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Convert sam to bam .
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam.bam; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam.bam; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 9.
+Finished job 8.
 5 of 11 steps (45%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (2):
@@ -111,11 +111,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Sort bam .
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/sorted.bam; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam.bam
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/sorted.bam; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam.bam
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 7.
+Finished job 5.
 6 of 11 steps (55%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (2):
@@ -126,11 +126,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Pilon polish contigs .
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.pilon.fasta; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/sorted.bam, tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.fasta
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/contigs.pilon.fasta; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/sorted.bam, tutorial_example1/thao2000.0.assembly.out/contigs.fasta
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 4.
+Finished job 2.
 7 of 11 steps (64%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (1):
@@ -140,7 +140,7 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---Assemble unmapped reads .
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.megahit/final.contigs.fa; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.1.fq, tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.2.fq
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/thao2000.megahit/final.contigs.fa; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.2.fq, tutorial_example1/thao2000.0.assembly.out/thao2000.mc.sam.unmapped.1.fq
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
@@ -154,11 +154,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---concanenate reference-guided and de novo contigs
-Reason: Missing output files: tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.final.fasta; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.pilon.fasta, tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.megahit/final.contigs.fa
+Reason: Missing output files: tutorial_example1/thao2000.0.assembly.out/contigs.final.fasta; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/contigs.pilon.fasta, tutorial_example1/thao2000.0.assembly.out/thao2000.megahit/final.contigs.fa
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 1.
+Finished job 0.
 9 of 11 steps (82%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (1):
@@ -168,11 +168,11 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 ---information reference-guided and de novo contigs
-Reason: Missing output files: tutorial_thao_2018_ref/metacompass_summary.tsv; Input files updated by another job: tutorial_thao_2018_ref/thao2000.0.assembly.out/thao2000.megahit/final.contigs.fa, tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.pilon.fasta, tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.final.fasta, tutorial_thao_2018_ref/thao2000.0.assembly.out/contigs.fasta
+Reason: Missing output files: tutorial_example1/metacompass_summary.tsv; Input files updated by another job: tutorial_example1/thao2000.0.assembly.out/contigs.fasta, tutorial_example1/thao2000.0.assembly.out/contigs.final.fasta, tutorial_example1/thao2000.0.assembly.out/contigs.pilon.fasta, tutorial_example1/thao2000.0.assembly.out/thao2000.megahit/final.contigs.fa
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 2.
+Finished job 4.
 10 of 11 steps (91%) done
 Resources before job selection: {'_cores': 1, '_nodes': 9223372036854775807}
 Ready jobs (1):
@@ -182,13 +182,13 @@ Selected jobs (1):
 Resources after job selection: {'_cores': 0, '_nodes': 9223372036854775806}
 
 localrule all:
-    input: tutorial_thao_2018_ref/metacompass_summary.tsv
-    jobid: 0
-    reason: Input files updated by another job: tutorial_thao_2018_ref/metacompass_summary.tsv
+    input: tutorial_example1/metacompass_summary.tsv
+    jobid: 1
+    reason: Input files updated by another job: tutorial_example1/metacompass_summary.tsv
 
 Releasing 1 _cores (now 1).
 Releasing 1 _nodes (now 9223372036854775807).
-Finished job 0.
+Finished job 1.
 11 of 11 steps (100%) done
 unlocking
 removing lock
