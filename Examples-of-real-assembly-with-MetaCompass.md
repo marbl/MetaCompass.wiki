@@ -220,4 +220,16 @@ metacompass.final.ctg.fa
 metacompass_summary.tsv
 ```
 
+metacompass_logs folder has log files with alignment, reference-guided assembly,  referece-guided error correction and de novo assembly resuts:
+```
+$cat tutorial_example1/metacompass_logs/thao2000.0.bowtie2map.log
+200000 reads; of these:
+  200000 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    199189 (99.59%) aligned exactly 1 time
+    811 (0.41%) aligned >1 times
+100.00% overall alignment rate
+```
+
+
 
