@@ -211,8 +211,13 @@ ls tutorial_example1/*
 
 tutorial_example1/metacompass_logs:
 thao2000.0.bowtie2map.log
-thao2000.0.megahit.log
+genomes_coverage.log
+thao2000.0.buildcontig.log
+thao2000.0.assembly.log
 thao2000.0.pilon.map.log
+thao2000.0.pilon.log
+thao2000.0.megahit.log
+
 
 tutorial_example1/metacompass_output:
 metacompass_assembly_stats.tsv
