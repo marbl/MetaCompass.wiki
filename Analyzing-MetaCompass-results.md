@@ -19,6 +19,7 @@ These headers are further described in the table below:
 |-------------|------------|------------|
 | File | Soccer     | Apple      |
 | # Contigs         | Basketball | Orange     |
+```
 |Total Size(Kbp)|||
 |Min Size|||
 |Max Size(Kbp)|||
