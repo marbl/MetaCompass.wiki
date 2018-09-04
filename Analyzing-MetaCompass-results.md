@@ -17,24 +17,24 @@ These headers are further described in the table below:
 
 | __Header__ | __Description__ | __Example__ |
 |-------------|------------|------------|
-| File | Soccer     | Apple      |
-| # Contigs         | Basketball | Orange     |
-|Total Size(Kbp)|||
-|Min Size|||
-|Max Size(Kbp)|||
-|Average Size|||
-|Median Size|||
-|N50|||
-|# N50 contigs|||
-|Size at 1Mbp (Kbp)|||
-|Number @ 1Mbp|||
-|Size at 2Mbp (Kbp)|||
-|Number @ 2Mbp|||
-|Size at 4Mbp (Kbp)|||
-|Number @ 4Mbp|||
-|Size at 10Mbp (Kbp)|||
-|Number @ 10Mbp|||
-|GC content [%]|||
+| File | Name of fasta file     | tutorial_example1/thao2000.0.assembly.out/contigs.final.fasta      |
+| # Contigs         | Number of contigs | 1     |
+|Total Size(Kbp)| Total assembly size in Kbp|157534|
+|Min Size|size of the shortest contig|	157534	|
+|Max Size(Kbp)|size of the largest contig|157534|
+|Average Size|Average contig size|157534.00|
+|Median Size|Median contig size|	157534.00|
+|N50|minimum contig length needed to cover 50% of the total metagenome|	157534|
+|# N50 contigs|Also known as L50. L50 count is defined as the smallest number of contigs whose length sum produces N50 (from https://en.wikipedia.org/wiki/N50,_L50,_and_related_statistics#N50)|	1	|
+|Size at 1Mbp (Kbp)|) represents the size of the largest contig C such that the sum of all contigs larger than C exceeds 1Mbp|0.00|
+|Number @ 1Mbp|represents the number of contigs larger than 1Mbp|	0	|
+|Size at 2Mbp (Kbp)|represents the size of the largest contig C such that the sum of all contigs larger than C exceeds 2Mbp|0.00|
+|Number @ 2Mbp|represents the number of contigs larger than 2Mbp|	0	|
+|Size at 4Mbp (Kbp)|represents the size of the largest contig C such that the sum of all contigs larger than C exceeds 4Mbp|0.00|
+|Number @ 4Mbp|represents the number of contigs larger than 4Mbp|	00.00|
+|Size at 10Mbp (Kbp)|represents the size of the largest contig C such that the sum of all contigs larger than C exceeds 10Mbp|	0	|
+|Number @ 10Mbp|represents the number of contigs larger than 10Mbp||
+|GC content [%]|The GC content (percentage) is the number of GC nucleotides divided by the total nucleotides. |14.55|
 
 ==> metacompass.final.ctg.fa <==
 ```
