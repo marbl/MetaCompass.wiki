@@ -54,10 +54,13 @@ These headers are further described in the table below:
 |Ref_length| Size of Reference genome in bp|157543|
 |coverage| breadth of coverage|0.999962|
 
-==> metacompass_summary.tsv <==
+"metacompass_summary.tsv" contains metadata per assembled contig. This file header is as follows:
+
 ```
 contig ID	contig size	reference genome	position start	position end	genome name
 ```
+These headers are further described in the table below:
+
 | __Header__ | __Description__ | __Example__ |
 |-------------|------------|------------|
 | contig ID | Name of fasta file     | NC_018417.1_0_pilon |
@@ -65,7 +68,9 @@ contig ID	contig size	reference genome	position start	position end	genome name
 |reference genome| Accession number|NC_018417.1|
 |position start|start of alingment|	6	|
 |position end|end of alignment|157540|
-|genome namet|size of the shortest contig|Candidatus Carsonella ruddii HT isolate Thao2000, complete genome|
+|genome name|size of the shortest contig|Candidatus Carsonella ruddii HT isolate Thao2000, complete genome|
+
+Note that only reference-guided assembled contigs contain all information. De novo contigs only contain only a contig ID and contig size.
 
 ## Reference-guided Contigs
 ## De novo contigs unassembled reads
