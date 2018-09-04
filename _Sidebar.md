@@ -10,8 +10,7 @@
    + [Assembly](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#assembly)
    + [Error correction](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#error-correction)
 4. [Examples of real assembly with MetaCompass](https://github.com/marbl/MetaCompass/wiki/Examples-of-real-assembly-with-MetaCompass)
-   + [Error correction](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#error-correction)
-   + [Error correction](https://github.com/marbl/MetaCompass/wiki/MetaCompass-Steps#error-correction)
-
+   + [Reference guided assembly without reference selection](https://github.com/marbl/MetaCompass/wiki/Reference-guided-assembly-without-reference-selection)
+   + [Reference guided assembly with reference selectionn](https://github.com/marbl/MetaCompass/wiki/Reference-guided-assembly-with-reference-selection)
 5. [Analyzing MetaCompass results](https://github.com/marbl/MetaCompass/wiki/Analyzing-MetaCompass-results)
 
