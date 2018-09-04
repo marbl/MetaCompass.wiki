@@ -7,7 +7,7 @@ metacompass.final.ctg.fa         - Assembled contigs in fasta format
 metacompass.geonmes.coverage.txt - Coverage per genome(Breadth by Default)
 metacompass_summary.tsv          - De novo and Reference-guided assembly contigs list
 ```
-
+## Assembly statistics
 "metacompass_assembly_stats.tsv" header is as follows:
 
 ```
@@ -40,6 +40,7 @@ These headers are further described in the table below:
 ```
 >NC_018417.1_0_pilon
 ```
+## Assembly Coverage
 
 "metacompass.genomes_coverage.txt" contains the breadth of coverage per reference genome. Multimapped reads are assigned to the reference genome with the highest breadth of coverage. This file header is as follows:
 ```
@@ -54,6 +55,8 @@ These headers are further described in the table below:
 |Ref_length| Size of Reference genome in bp|157543|
 |coverage| breadth of coverage|0.999962|
 
+## Contigs
+Reference-guided Contigs, De novo contigs from unassembled reads Combined contigs
 "metacompass_summary.tsv" contains metadata per assembled contig. This file header is as follows:
 
 ```
@@ -72,8 +75,4 @@ These headers are further described in the table below:
 
 Note that only reference-guided assembled contigs contain all information. De novo contigs only contain only a contig ID and contig size.
 
-## Reference-guided Contigs
-## De novo contigs unassembled reads
-## Combined contigs
-## Assembly Coverage
-## Assembly statistics
+
