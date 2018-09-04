@@ -17,24 +17,25 @@ These headers are further described in the table below:
 ```
 | __Header__ | __Description__ | __Example__ |
 |-------------|------------|------------|
-| File         | Soccer     | Apple      |
+| File | Soccer     | Apple      |
 | # Contigs         | Basketball | Orange     |
-|Total Size(Kbp)||
-|Min Size||
-|Max Size(Kbp)||
-|Average Size||
-|Median Size||
-|N50||
-|# N50 contigs||
-|Size at 1Mbp (Kbp)||
-|Number @ 1Mbp||
-|Size at 2Mbp (Kbp)||
-|Number @ 2Mbp||
-|Size at 4Mbp (Kbp)||
-|Number @ 4Mbp||
-|Size at 10Mbp (Kbp)||
-|Number @ 10Mbp||
-|GC content [%]||
+|Total Size(Kbp)|||
+|Min Size|||
+|Max Size(Kbp)|||
+|Average Size|||
+|Median Size|||
+|N50|||
+|# N50 contigs|||
+|Size at 1Mbp (Kbp)|||
+|Number @ 1Mbp|||
+|Size at 2Mbp (Kbp)|||
+|Number @ 2Mbp|||
+|Size at 4Mbp (Kbp)|||
+|Number @ 4Mbp|||
+|Size at 10Mbp (Kbp)|||
+|Number @ 10Mbp|||
+|GC content [%]|||
+
 ```
 ==> metacompass.final.ctg.fa <==
 ```
