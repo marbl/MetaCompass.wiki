@@ -58,8 +58,14 @@ These headers are further described in the table below:
 ```
 contig ID	contig size	reference genome	position start	position end	genome name
 ```
-
-NC_018417.1_0_pilon	157534	NC_018417.1	6 157540	Candidatus Carsonella ruddii HT isolate Thao2000, complete genome
+| __Header__ | __Description__ | __Example__ |
+|-------------|------------|------------|
+| contig ID | Name of fasta file     | NC_018417.1_0_pilon |
+| contig size | Size of contig in bp | 157534     |
+|reference genome| Accession number|NC_018417.1|
+|position start|start of alingment|	6	|
+|position end|end of alignment|157540|
+|genome namet|size of the shortest contig|Candidatus Carsonella ruddii HT isolate Thao2000, complete genome|
 
 ## Reference-guided Contigs
 ## De novo contigs unassembled reads
