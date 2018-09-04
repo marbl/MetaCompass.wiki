@@ -1,11 +1,28 @@
 # Analyze results
-MetaCompass provides 3 results by default:
+MetaCompass provides 4 results:
 ```
-metacompass.final.ctg.fa       - Assembled contigs in fasta format
-metacompass_summary.tsv        - Contig ID, contig size, reference genome, position start, position end, genome name
-metacompass_assembly_stats.tsv - #Contigs, Total Size, Min size, Max size, Avetage Size, Median Size, N50, Size and Number at 1Mbp, 2Mbp, 4Mbp and 10Mbp 
+metacompass_assembly_stats.tsv   - Assembly statistics 
+metacompass.final.ctg.fa         - Assembled contigs in fasta format
+metacompass.geonmes.coverage.txt - Coverage per genome(Breadth by Default)
+metacompass_summary.tsv          - De novo and Reference-guided assembly contigs list
 ```
 
+==> metacompass_assembly_stats.tsv <==
+```
+File	# Contigs	Total Size(Kbp)	Min Size	Max Size(Kbp)	Average Size	Median Size	N50	# N50 contigs	Size at 1Mbp (Kbp)	Number @ 1Mbp	Size at 2Mbp (Kbp)	Number @ 2Mbp	Size at 4Mbp (Kbp)	Number @ 4Mbp	Size at 10Mbp (Kbp)	Number @ 10Mbp	GC content [%]
+```
+==> metacompass.final.ctg.fa <==
+```
+>NC_018417.1_0_pilon
+```
+==> metacompass.genomes_coverage.txt <==
+``
+Ref_id	bases	Ref_length	coverage
+```
+==> metacompass_summary.tsv <==
+```
+contig ID	contig size	reference genome	position start	position end	genome name
+```
 
 ## Reference-guided Contigs
 ## De novo contigs unassembled reads
