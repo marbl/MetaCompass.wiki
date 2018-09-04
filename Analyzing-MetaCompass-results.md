@@ -19,7 +19,6 @@ These headers are further described in the table below:
 |-------------|------------|------------|
 | File | Soccer     | Apple      |
 | # Contigs         | Basketball | Orange     |
-
 |Total Size(Kbp)|||
 |Min Size|||
 |Max Size(Kbp)|||
@@ -37,7 +36,6 @@ These headers are further described in the table below:
 |Number @ 10Mbp|||
 |GC content [%]|||
 
-```
 ==> metacompass.final.ctg.fa <==
 ```
 >NC_018417.1_0_pilon
