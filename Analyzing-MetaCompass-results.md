@@ -41,14 +41,24 @@ These headers are further described in the table below:
 >NC_018417.1_0_pilon
 ```
 
-==> metacompass.genomes_coverage.txt <==
+"metacompass.genomes_coverage.txt" contains the breadth of coverage per reference genome. Multimapped reads are assigned to the reference genome with the highest breadth of coverage. This file header is as follows:
 ```
 Ref_id	bases	Ref_length	coverage
 ```
+These headers are further described in the table below:
+| __Header__ | __Description__ | __Example__ |
+|-------------|------------|------------|
+| Ref_id | Accession number of reference genome  | NC_018417.1 |
+| bases | Number of read bases aligned to the genome in bp | 157537 |
+|Ref_length| Size of Reference genome in bp|157543	|
+|coverage| breadth of coverage|0.999962|
+
 ==> metacompass_summary.tsv <==
 ```
 contig ID	contig size	reference genome	position start	position end	genome name
 ```
+
+NC_018417.1_0_pilon	157534	NC_018417.1	6 157540	Candidatus Carsonella ruddii HT isolate Thao2000, complete genome
 
 ## Reference-guided Contigs
 ## De novo contigs unassembled reads
