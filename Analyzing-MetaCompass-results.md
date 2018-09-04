@@ -46,11 +46,12 @@ These headers are further described in the table below:
 Ref_id	bases	Ref_length	coverage
 ```
 These headers are further described in the table below:
+
 | __Header__ | __Description__ | __Example__ |
 |-------------|------------|------------|
 | Ref_id | Accession number of reference genome  | NC_018417.1 |
 | bases | Number of read bases aligned to the genome in bp | 157537 |
-|Ref_length| Size of Reference genome in bp|157543	|
+|Ref_length| Size of Reference genome in bp|157543|
 |coverage| breadth of coverage|0.999962|
 
 ==> metacompass_summary.tsv <==
