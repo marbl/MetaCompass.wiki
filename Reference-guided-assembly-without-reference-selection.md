@@ -258,7 +258,7 @@ metacompass_output
 The intermediate_files folder contains the following subfolders:
 
 ```
-$ ls -1 tutorial_example1_k/intermediate_files:
+$ ls -1 tutorial_example1_k/intermediate_files
 assembly_output
 mapped_reads
 pilon_output
