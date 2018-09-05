@@ -233,7 +233,7 @@ thao2000.pilon.log
 thao2000.samtools.log
 ```
 
-log files include alignment, reference-guided assembly,  referece-guided error correction and de novo assembly results. The bowtie2 log life in this example has the read mapping information:
+log files include alignment, reference-guided assembly,  reference-guided error correction, and _de novo_ assembly info. The bowtie2 log life in this example has the read mapping information:
 ```
 $cat tutorial_example1/metacompass_logs/thao2000.0.bowtie2map.log
 200000 reads; of these:
@@ -242,7 +242,7 @@ $cat tutorial_example1/metacompass_logs/thao2000.0.bowtie2map.log
     199189 (99.59%) aligned exactly 1 time
     811 (0.41%) aligned >1 times
 100.00% overall alignment rate
-
+```
 "metacompass_output" contains the results, exaplained in [Analyzing MetaCompass results](https://github.com/marbl/MetaCompass/wiki/Analyzing-MetaCompass-results)":
 ```
 tutorial_example1/metacompass_output:
@@ -255,7 +255,7 @@ metacompass_summary.tsv
 The -k option keeps intermediate outputs from MetaCompass. The intermediate_files folder contains files required for some downstream analysis. To keep intermediate outputs and redirect standard output to a file modified the previous command as follows:
 
 ```
-$ python3 go_metacompass.py -r tutorial/Candidatus_Carsonella_ruddii_HT_Thao2000.fasta -P tutorial/thao2000.1.fq,tutorial/thao2000.2.fq -o tutorial_example1 -m 1 -t 4 -k > tutorial_example1.metacompass.log 2>&1
+$ python3 go_metacompass.py -r tutorial/Candidatus_Carsonella_ruddii_HT_Thao2000.fasta -P tutorial/thao2000.1.fq,tutorial/thao2000.2.fq -o tutorial_example1 -k > tutorial_example1.metacompass.log 2>&1
 ```
 
 The results are the same as the one found in the previous example but with the addition of the intermediate_files folder:
