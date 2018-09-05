@@ -36,9 +36,14 @@ These headers are further described in the table below:
 |Number @ 10Mbp|represents the number of contigs larger than 10Mbp||
 |GC content [%]|The GC content (percentage) is the number of GC nucleotides divided by the total nucleotides. |14.55|
 
-==> metacompass.final.ctg.fa <==
+
+##Assembled contigs in fasta format
+
+MetaCompass fasta file "metacompass.final.ctg.fa" contains a combinations of Reference-guided Contigs from reads aligning to reference genomes, and De novo contigs from unmapped reads(See [megahit](https://github.com/voutcn/megahit/wiki) for more info). Contigs names have different format depending on the assembly method. For example, reference guided contigs start with the reference genome accesssion number followed by a contig id number and "_pilon". Two examples of fasta headers:
 ```
 >NC_018417.1_0_pilon
+>k99_234 flag=1 multi=628.3844 len=471
+
 ```
 ## Assembly Coverage
 
@@ -55,8 +60,7 @@ These headers are further described in the table below:
 |Ref_length| Size of Reference genome in bp|157543|
 |coverage| breadth of coverage|0.999962|
 
-## Contigs
-Reference-guided Contigs, De novo contigs from unassembled reads Combined contigs
+## Contigs summary
 "metacompass_summary.tsv" contains metadata per assembled contig. This file header is as follows:
 
 ```
