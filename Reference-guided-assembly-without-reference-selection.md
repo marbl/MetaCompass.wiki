@@ -213,3 +213,53 @@ Snakemake--->[OK]
 Cleaning up files..
 MetaCompass finished succesfully!
 ```
+
+The default output is in the user specified directory tutorial_example1:
+
+```
+$ ls -1 tutorial_example1
+metacompass_logs
+metacompass_output
+```
+"metacompass_logs" contains individual log files for each software run:
+
+```
+$ ls -1 tutorial_example1/metacompass_logs:
+thao2000.0.bowtie2map.log
+thao2000.0.megahit.log
+thao2000.0.pilon.map.log
+thao2000.buildcontigs.log
+thao2000.pilon.log
+thao2000.samtools.log
+```
+"metacompass_output" contains the results, exaplained in [Analyzing MetaCompass results](https://github.com/marbl/MetaCompass/wiki/Analyzing-MetaCompass-results)":
+
+tutorial_example1/metacompass_output:
+metacompass_assembly_stats.tsv
+metacompass.final.ctg.fa
+metacompass.genomes_coverage.txt
+metacompass_summary.tsv
+```
+
+The -k option keeps intermediate outputs from MetaCompass. The intermediate_files folder contains files required for some downstream analysis. To keep intermediate outputs and redirect standard output to a file modified the previous command as follows:
+
+```
+$ python3 go_metacompass.py -r tutorial/Candidatus_Carsonella_ruddii_HT_Thao2000.fasta -P tutorial/thao2000.1.fq,tutorial/thao2000.2.fq -o tutorial_example1 -m 1 -t 4 -k > tutorial_example1.metacompass.log 2>&1
+```
+
+The results are the same as the one found in the previous example but with the addition of the intermediate_files folder:
+
+```
+$ ls -1 tutorial_example1_k
+intermediate_files
+metacompass_logs
+metacompass_output
+```
+The intermediate_files folder contains the following subfolders:
+
+```
+$ ls -1 tutorial_example1_k/intermediate_files:
+assembly_output
+mapped_reads
+pilon_output
+```
