@@ -37,7 +37,7 @@ These headers are further described in the table below:
 |GC content [%]|The GC content (percentage) is the number of GC nucleotides divided by the total nucleotides. |14.55|
 
 
-##Assembled contigs in fasta format
+## Assembled contigs in fasta format
 
 MetaCompass fasta file "metacompass.final.ctg.fa" contains a combinations of Reference-guided Contigs from reads aligning to reference genomes, and De novo contigs from unmapped reads(See [megahit](https://github.com/voutcn/megahit/wiki) for more info). Contigs names have different format depending on the assembly method. For example, reference guided contigs start with the reference genome accesssion number followed by a contig id number and "_pilon". Two examples of fasta headers:
 ```
