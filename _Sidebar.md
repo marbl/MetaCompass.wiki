@@ -13,4 +13,5 @@
    + [Reference guided assembly without reference selection](https://github.com/marbl/MetaCompass/wiki/Reference-guided-assembly-without-reference-selection)
    + [Reference guided assembly with reference selectionn](https://github.com/marbl/MetaCompass/wiki/Reference-guided-assembly-with-reference-selection)
 5. [Analyzing MetaCompass results](https://github.com/marbl/MetaCompass/wiki/Analyzing-MetaCompass-results)
+6. [Visualizing MetaCompass assembly results](https://github.com/marbl/MetaCompass/wiki/Visualizing-MetaCompass-assembly-results)
 
