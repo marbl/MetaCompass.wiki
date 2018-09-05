@@ -233,7 +233,7 @@ thao2000.pilon.log
 thao2000.samtools.log
 ```
 "metacompass_output" contains the results, exaplained in [Analyzing MetaCompass results](https://github.com/marbl/MetaCompass/wiki/Analyzing-MetaCompass-results)":
-
+```
 tutorial_example1/metacompass_output:
 metacompass_assembly_stats.tsv
 metacompass.final.ctg.fa
