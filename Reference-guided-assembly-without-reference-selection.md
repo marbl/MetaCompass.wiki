@@ -282,7 +282,6 @@ tutorial_example1_k/intermediate_files/assembly_output:
 contigs.fasta
 selected_maps.sam
 thao2000.sam
-thao2000.sam.all
 
 tutorial_example1_k/intermediate_files/mapped_reads:
 thao2000.mc.sam
